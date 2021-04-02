@@ -7,20 +7,21 @@
             imgUrl: 'imgur.com/cat'
           }
         },
-        users: {
-          5: {
-            id: 5,
-            username: 'anon',
-            imgUrl: 'imgur.com/anon',
-        },
-        ui: {
-          loading: [true/false],
-        },
-        errors: {
+      users: {
+        5: {
+          id: 5,
+          username: 'anon',
+          imgUrl: 'imgur.com/anon',
+       },
+      ui: {
+        loading: [true/false],
+      },
+      errors: {
           login: ['Incorrect username or password'],
           imgUpload: ['File could not be uploaded']
-        },
-        session: {
-          currentUserId: 7
-        }
+      },
+      session: {
+        currentUserId: 7
+      }
+    }
 
