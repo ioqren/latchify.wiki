@@ -20,7 +20,7 @@
 		* return pattern
 	* `POST /api/patterns`
 		* create pattern
-	* `PATCH /api/patterns/:patternId`
+	* `PATCH /api/patterns/:patternId/edit`
 		* edit pattern
 	* `DELETE /api/patterns/:patternId`
 		* delete pattern
