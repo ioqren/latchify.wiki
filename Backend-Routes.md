@@ -6,8 +6,6 @@
 * `users`
 	* `POST /api/users`
 		* sign up
-	* `GET /api/users/:userId/edit`
-		* show user edit page
 	* `PATCH /api/users/:userId`
 		* update user info
 * `session`
@@ -22,8 +20,6 @@
 		* return pattern
 	* `POST /api/patterns`
 		* create pattern
-	* `GET /api/patterns/:patternId/edit`
-		* show pattern edit page
 	* `PATCH /api/patterns/:patternId`
 		* edit pattern
 	* `DELETE /api/patterns/:patternId`
