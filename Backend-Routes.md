@@ -6,6 +6,8 @@
 * `users`
 	* `POST /api/users`
 		* sign up
+        * `PATCH /api/users/:userId/edit`
+                * update user info
 * `session`
 	* `POST /api/session`
 		* login
