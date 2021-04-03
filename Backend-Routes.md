@@ -12,7 +12,7 @@
 	* `DELETE /api/session`
 		* logout
 * `patterns`
-        * `GET /api/patterns`
+	* `GET /api/patterns`
 		* return patterns with specified params
 	* `GET /api/patterns/:patternId`
 		* return pattern
