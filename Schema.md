@@ -15,6 +15,8 @@
 |--|--|--|
 | ```id``` | integer | not null, primary key
 | ```title``` | string | not null
+| ```img``` | binary | not null
+| ```yarn_grid``` | json | not null
 | ``` author_id``` | integer | not null, indexed, foreign key
 | ```created_at``` | datetime | not null
 | ```updated_at``` | datetime | not null
