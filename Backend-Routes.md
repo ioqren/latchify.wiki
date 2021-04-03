@@ -22,7 +22,7 @@
 		* return pattern
 	* `POST /api/patterns`
 		* create pattern
-	* `GET/api/patterns/:patternId/edit`
+	* `GET /api/patterns/:patternId/edit`
 		* show pattern edit page
 	* `PATCH /api/patterns/:patternId`
 		* edit pattern
